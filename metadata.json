@@ -1,0 +1,6 @@
+{
+  "name": "Silvora Traders – Billing App",
+  "description": "Mobile-first silver jewellery, coins, articles, and gift items billing, stock, customer udhar, and profit management app for Silvora Traders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
